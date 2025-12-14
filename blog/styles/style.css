@@ -1,0 +1,26 @@
+
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+.image{
+    width: 900px;
+}
+
+#blog_1{
+    font-size: large;
+}
+
+#blog_2{
+    font-size: large;
+}
+
+footer{
+    background-color: #333;
+    height: 100px;
+    width: auto;
+}
+
